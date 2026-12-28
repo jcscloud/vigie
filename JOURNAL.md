@@ -11,6 +11,7 @@
 - **V1.6** : 119 fuites françaises de 2026, de janvier à décembre, avec recherche et tri par type de donnée ; fuites mondiales de 2026 ajoutées automatiquement ; deux gros boutons sur l'accueil.
 - **V1.7** : nouvelle identité bleue, icône cadenas de sécurité entouré de symboles (mail, banque, dossiers, Wi-Fi, alerte) à la place du robot jaune.
 - **V1.8** : interface refaite : état général, une recommandation à la fois, six tuiles illustrées et des écrans séparés, avec un menu latéral sur ordinateur.
+- **V1.9, audit** : 13 défauts reproduits puis corrigés. Stabilité : mémoire abîmée, comptage des accès de nuit, gros fichiers lus par blocs. Sécurité : pollution de prototype par un rapport piégé, réponses réseau contrôlées, délais maximum, mode hors ligne fiabilisé.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
