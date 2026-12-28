@@ -18,6 +18,7 @@
 - **V2.3, un seul bouton** : l'accueil est réduit à un gros bouton « Scanner ». Vigie vérifie les services, le rapport iPhone, les réglages et la double sécurité à la suite, puis propose trois choses à faire au maximum, une par une. Les huit outils restent accessibles dans « Tous les outils ». Menu du téléphone réduit à trois boutons.
 - **V2.4, scan plus juste** : la liste de départ proposait 12 services qui avaient tous fuité, elle montre maintenant 24 services courants, touchés ou non. On peut ajouter le sien pendant le scan. Une alerte lue n'est plus affichée en rouge. L'orange est réservé aux vraies alertes. Détecteur d'arnaques : plus de 30 marques ajoutées. Nouveau test sur 20 messages inventés inédits : 7 arnaques repérées sur 10, aucune fausse alerte.
 - **V2.5, avis des testeurs** : bouton « Donner mon avis » sur l'accueil et lien « Vigie s'est trompée ? » dans le détecteur d'arnaques. Ils ouvrent un e-mail déjà préparé dans l'appli mail ; Vigie n'envoie rien elle-même.
+- **V2.6, accueil moins stressant** : la bannière rouge « 11 alertes à regarder » devient bleue et dit « Alertes à voir aujourd'hui : 11 ».
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
