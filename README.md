@@ -34,8 +34,37 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
 4. **Duplicates**: finds exact copies of files and photos (SHA-256) and near-identical photos (perceptual hash), all on the phone. Deletion stays manual: iOS does not let web apps delete files.
 5. **Two-step security guide**: explains Google Authenticator to beginners, with steps for 8 common accounts and a reminder about backup codes.
-6. **Scam checker**: pick a screenshot (text is read on the phone with [Tesseract](https://github.com/naptha/tesseract.js), Apache 2.0) or paste a suspicious text, email or link, and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device; it cannot guarantee that a message is safe.
+6. **Scam checker**: pick a screenshot (text is read on the phone with [Tesseract](https://github.com/naptha/tesseract.js), Apache 2.0) or paste a suspicious text, email or link, and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device, except the optional AI opinion; it cannot guarantee that a message is safe.
 7. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
+
+## A real test: the scam Vigie missed
+
+On 28 December 2026 a tester received a real phishing email: a free "medical kit" using the name of Doctolib, a well-known medical booking service. He gave Vigie a screenshot, and Vigie answered **"No known sign found"**. It was wrong.
+
+<table>
+<tr><th>The scam email</th><th>Before: missed</th><th>After: detected</th></tr>
+<tr><td><img src="captures/5-arnaque-ratee.png" width="230" alt="The scam email"></td><td><img src="captures/6-avant.png" width="230" alt="Before: missed"></td><td><img src="captures/7-apres.png" width="230" alt="After: detected"></td></tr>
+</table>
+
+**Why it failed**
+
+1. The key sentences were written in very pale grey, so the text reader skipped them.
+2. The checker only knew a list of tricks, and this one was not on it.
+
+**What changed**
+
+1. Each screenshot is now read twice, once by comparing every pixel with the background around it.
+2. New rules: fake prize, free kit, fake survey, reward to claim.
+3. A list will always be one step behind, so I added an **AI model** (Gemma, on Cloudflare Workers AI) for scams nobody has listed yet. It is only used if the person asks: phone numbers and email addresses are removed first, and Vigie does not store the message.
+
+<table>
+<tr><th>Ask the AI</th><th>Its answer</th><th>Scam of the moment</th></tr>
+<tr><td><img src="captures/8-demander-ia.png" width="230" alt="Ask the AI"></td><td><img src="captures/9-avis-ia.png" width="230" alt="Its answer"></td><td><img src="captures/10-arnaque-du-moment.png" width="230" alt="Scam of the moment"></td></tr>
+</table>
+
+**Measured on 24 made-up messages:** the AI flagged 12 scams out of 12 and wrongly accused 1 normal message out of 12. This is a small test, and it can still be wrong.
+
+*The email shown is a reproduction without personal data. Doctolib has nothing to do with it: its name was misused.*
 
 ## What improved
 
@@ -117,8 +146,37 @@ Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois chos
 3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
 4. **Doublons** : repère les copies exactes de fichiers et de photos (SHA-256) et les photos presque identiques (empreinte visuelle), le tout sur le téléphone. La suppression reste manuelle : iOS ne laisse pas une appli web supprimer des fichiers.
 5. **Double sécurité** : explique Google Authenticator aux débutants, avec les étapes pour 8 comptes courants et un rappel sur les codes de secours.
-6. **Arnaque ou pas ?** : on choisit une capture d'écran, ou on colle un SMS, un e-mail ou un lien suspect, et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil ; elle ne peut pas garantir qu'un message est sûr.
+6. **Arnaque ou pas ?** : on choisit une capture d'écran, ou on colle un SMS, un e-mail ou un lien suspect, et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil, sauf l'avis de l'IA si on le demande ; elle ne peut pas garantir qu'un message est sûr.
 7. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+
+## Un vrai test : l'arnaque que Vigie a ratée
+
+Le 28 décembre 2026, un testeur a reçu un vrai mail d'arnaque : un « kit médical » gratuit au nom de Doctolib. Il a donné la capture à Vigie, qui a répondu **« Aucun signe connu trouvé »**. C'était faux.
+
+<table>
+<tr><th>Le mail d’arnaque</th><th>Avant : ratée</th><th>Après : repérée</th></tr>
+<tr><td><img src="captures/5-arnaque-ratee.png" width="230" alt="Le mail d’arnaque"></td><td><img src="captures/6-avant.png" width="230" alt="Avant : ratée"></td><td><img src="captures/7-apres.png" width="230" alt="Après : repérée"></td></tr>
+</table>
+
+**Pourquoi ça a raté**
+
+1. Les phrases importantes étaient écrites en gris très pâle : le lecteur de texte les a sautées.
+2. Vigie connaissait seulement une liste de pièges, et celui-là n'y était pas.
+
+**Ce qui a changé**
+
+1. Chaque capture est lue deux fois, dont une en comparant chaque point au fond qui l'entoure.
+2. Nouvelles règles : faux gagnant, kit gratuit, fausse enquête, récompense à réclamer.
+3. Une liste aura toujours un train de retard. J'ai donc ajouté une **IA** (Gemma, sur Cloudflare Workers AI) pour les arnaques que personne n'a encore listées. Elle sert seulement si la personne le demande : les numéros et les adresses e-mail sont retirés avant l'envoi, et Vigie ne garde pas le message.
+
+<table>
+<tr><th>Demander à l’IA</th><th>Sa réponse</th><th>L’arnaque du moment</th></tr>
+<tr><td><img src="captures/8-demander-ia.png" width="230" alt="Demander à l’IA"></td><td><img src="captures/9-avis-ia.png" width="230" alt="Sa réponse"></td><td><img src="captures/10-arnaque-du-moment.png" width="230" alt="L’arnaque du moment"></td></tr>
+</table>
+
+**Mesuré sur 24 messages inventés :** l'IA a repéré 12 arnaques sur 12 et accusé à tort 1 message normal sur 12. C'est un petit test, et elle peut encore se tromper.
+
+*Le mail montré est une reproduction sans donnée personnelle. Doctolib n'y est pour rien : son nom a été utilisé par des escrocs.*
 
 ## Les améliorations en images
 
