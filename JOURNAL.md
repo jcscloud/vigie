@@ -20,6 +20,7 @@
 - **V2.5, avis des testeurs** : bouton « Donner mon avis » sur l'accueil et lien « Vigie s'est trompée ? » dans le détecteur d'arnaques. Ils ouvrent un e-mail déjà préparé dans l'appli mail ; Vigie n'envoie rien elle-même.
 - **V2.6, accueil moins stressant** : la bannière rouge « 11 alertes à regarder » devient bleue et dit « Alertes à voir aujourd'hui : 11 ».
 - **V2.7, capture d'écran** : bouton « Choisir une capture d'écran » sous « Scanner ». Vigie lit le texte de l'image et donne son avis tout de suite, sans rien copier. La lecture se fait sur le téléphone (Tesseract, licence Apache 2.0) : l'image n'est ni envoyée ni enregistrée, et le lecteur est isolé du reste de l'appli. Environ 2,2 Mo à charger la première fois, puis ça marche hors ligne. Test sur 18 captures fabriquées (9 messages, mode clair et sombre) : 16 bien jugées au premier essai, 18 après correction des retours à la ligne. Pas encore testé avec de vraies captures sur iPhone et Android.
+- **V2.7.1, phrase plus claire** : après un scan, « 11 fuites à regarder » devient « 11 de tes services ont eu une fuite », pour qu'on ne croie pas que la fuite vient du téléphone.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
