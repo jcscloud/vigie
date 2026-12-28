@@ -1,44 +1,101 @@
-# Vigie, robot anti-fuites de données
+# vigie
 
-Une appli web pour téléphone qui signale les fuites de données touchant les services que tu utilises, et t'explique quoi faire.
+**English** · [Français](#-version-française)
 
-> Ce dépôt présente le projet. Le code source reste privé.
+A small robot for your phone that **flags data breaches** affecting the services you use, analyses the iPhone privacy report, and tells you what to do.
+The source code is private; this public repository presents **the project, why it exists and how it works**.
 
-![Écran d'accueil de Vigie](captures/accueil.png)
+![Vigie home screen](captures/accueil.png)
 
-## Pourquoi ce projet
+## The problem
 
-Les fuites de données se multiplient en France. Après une fuite, beaucoup de gens reçoivent de faux SMS ou des appels de faux conseillers bancaires, sans savoir qu'ils sont concernés ni comment réagir. Vigie rend l'information simple et donne les bons gestes.
+Data breaches keep multiplying in France. Afterwards, people receive fake text messages and calls from fake bank advisers, often without knowing their data leaked or how to react.
 
-## À quoi ça sert
+## The solution
 
-- **Mes services** : on coche les services qu'on utilise, le robot signale ceux qui ont subi une fuite récente, avec la source.
-- **Scan iPhone** : analyse le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage).
-- **Mot de passe** : vérifie s'il est déjà apparu dans une fuite, sans jamais l'envoyer.
-- **Urgence** : les gestes à faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+```mermaid
+flowchart LR
+    A[Services I use] --> D{Vigie}
+    B[iPhone privacy report<br/>.ndjson file] --> D
+    C[Password<br/>hashed on the phone] --> D
+    D -- breach found --> E[Alert + source]
+    E --> F[Steps to take]
+    D -- nothing known --> G[No known breach]
+```
+
+1. **My services**: tick the services you use; the robot flags those hit by a recent breach, with the source.
+2. **iPhone scan**: reads the App Privacy Report exported by iOS (microphone, camera, location, tracking domains). The file is processed on the phone and never uploaded.
+3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
+4. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
+
+## What I did
+
+- Came up with the idea and chose the features: breach alerts, phone analysis, installable app.
+- Directed the development with an AI assistant (Claude), which wrote the code.
+
+## Technical choices
+
+- **HTML, CSS, JavaScript**: no framework, no server, no account, no tracker.
+- **PWA**: installs on the home screen and opens offline.
+- **Cloudflare Pages** for hosting (in progress).
+
+## Limits and status
+
+- Vigie does not detect viruses and cannot read the whole phone: iOS forbids it.
+- A breach at a service does not prove that your account is affected.
+- Tested with simulated data; a real iPhone report is still to be tested.
+
+## Author
+
+**jcs-cloud**. Data: [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Progress log: [JOURNAL.md](JOURNAL.md) (French).
+
+---
+
+## 🇫🇷 Version française
+
+Un petit robot pour téléphone qui **signale les fuites de données** touchant les services que tu utilises, analyse le rapport de confidentialité de l'iPhone et t'explique quoi faire.
+Le code source reste privé ; ce dépôt public présente **le projet, pourquoi il existe et comment il marche**.
+
+## Le problème
+
+Les fuites de données se multiplient en France. Ensuite, les gens reçoivent de faux SMS et des appels de faux conseillers bancaires, souvent sans savoir que leurs données ont fuité ni comment réagir.
+
+## La solution
+
+```mermaid
+flowchart LR
+    A[Mes services] --> D{Vigie}
+    B[Rapport iPhone<br/>fichier .ndjson] --> D
+    C[Mot de passe<br/>haché sur le téléphone] --> D
+    D -- fuite trouvée --> E[Alerte + source]
+    E --> F[Gestes à faire]
+    D -- rien de connu --> G[Aucune fuite connue]
+```
+
+1. **Mes services** : on coche les services qu'on utilise ; le robot signale ceux touchés par une fuite récente, avec la source.
+2. **Scan iPhone** : lit le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage). Le fichier est traité sur le téléphone, jamais envoyé.
+3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
+4. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+
+![Scan iPhone, exemple avec des données inventées](captures/scan.png)
 
 ## Ce que j'ai fait
 
-- Imaginé le projet et choisi ses fonctions : alerte de fuites, analyse du téléphone, version appli.
+- Trouvé l'idée et choisi les fonctions : alerte de fuites, analyse du téléphone, appli installable.
 - Dirigé le développement avec l'aide d'une IA (Claude), qui a écrit le code.
 
 ## Choix techniques
 
-- HTML, CSS et JavaScript, sans framework ni serveur.
-- Analyse du rapport iPhone directement dans le navigateur : le fichier n'est pas envoyé.
-- Mots de passe comparés par k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 sont transmis à Pwned Passwords.
-- Appli installable (PWA) qui s'ouvre hors ligne.
+- **HTML, CSS, JavaScript** : sans framework, sans serveur, sans compte, sans traceur.
+- **PWA** : s'installe sur l'écran d'accueil et s'ouvre hors ligne.
+- **Cloudflare Pages** pour l'hébergement (en cours).
 
 ## Limites et état du projet
 
-- Vigie ne détecte pas les virus et ne lit pas tout le téléphone : iOS l'interdit.
+- Vigie ne détecte pas les virus et ne peut pas lire tout le téléphone : iOS l'interdit.
 - Une fuite chez un service ne prouve pas que ton compte est touché.
-- Testé avec des données simulées. Reste à tester avec un vrai rapport d'iPhone et les vrais services en ligne.
+- Testé avec des données simulées ; reste à tester avec un vrai rapport d'iPhone.
 
-## Sources
+## Auteur
 
-[Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0), [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/), [17Cyber](https://17cyber.gouv.fr)
-
-## English summary
-
-Vigie is an installable web app (French UI) that flags data breaches affecting the services you use, analyses the iOS App Privacy Report locally, and checks passwords with k-anonymity. I came up with the idea and directed the development; the code was written with an AI assistant (Claude). Source code is private.
+**jcs-cloud**. Données : [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Aide officielle : [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/), [17Cyber](https://17cyber.gouv.fr). Suivi : [JOURNAL.md](JOURNAL.md).
