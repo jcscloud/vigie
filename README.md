@@ -44,9 +44,9 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 
 ## Technical choices
 
-- **HTML, CSS, JavaScript**: no framework, no server, no account, no tracker.
+- **HTML, CSS, JavaScript**: no framework, no account, no tracker.
 - **PWA**: installs on the home screen and opens offline.
-- **Cloudflare Pages** for hosting: live.
+- **Cloudflare Pages** for hosting: live. A small API with a D1 database (EU) stores only star ratings and reported scam sites, so the next person sees "already reported 3 times".
 
 ## Limits and status
 
@@ -106,9 +106,9 @@ Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois chos
 
 ## Choix techniques
 
-- **HTML, CSS, JavaScript** : sans framework, sans serveur, sans compte, sans traceur.
+- **HTML, CSS, JavaScript** : sans framework, sans compte, sans traceur.
 - **PWA** : s'installe sur l'écran d'accueil et s'ouvre hors ligne.
-- **Cloudflare Pages** pour l'hébergement : en ligne.
+- **Cloudflare Pages** pour l'hébergement : en ligne. Une petite API avec une base D1 (Union européenne) garde seulement les notes et les faux sites signalés, pour que les suivants voient « Déjà signalé 3 fois ».
 
 ## Limites et état du projet
 

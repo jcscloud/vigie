@@ -22,6 +22,7 @@
 - **V2.7, capture d'écran** : bouton « Choisir une capture d'écran » sous « Scanner ». Vigie lit le texte de l'image et donne son avis tout de suite, sans rien copier. La lecture se fait sur le téléphone (Tesseract, licence Apache 2.0) : l'image n'est ni envoyée ni enregistrée, et le lecteur est isolé du reste de l'appli. Environ 2,2 Mo à charger la première fois, puis ça marche hors ligne. Test sur 18 captures fabriquées (9 messages, mode clair et sombre) : 16 bien jugées au premier essai, 18 après correction des retours à la ligne.
 - **V2.7.1, phrase plus claire** : après un scan, « 11 fuites à regarder » devient « 11 de tes services ont eu une fuite », pour qu'on ne croie pas que la fuite vient du téléphone.
 - **V2.7.2, premier essai sur un vrai iPhone** : la lecture d'une vraie capture marche, mais elle a révélé deux défauts, corrigés. En mode sombre, les liens bleus n'étaient pas lus : une arnaque aurait pu passer pour un message normal. Un lien collé dans la case de l'expéditeur n'était pas analysé. Vigie prévient aussi quand elle ne voit aucun lien sur la capture. Test : la vraie capture (quatre liens lus sur quatre) et 20 captures fabriquées avec liens bleus.
+- **V2.8, les utilisateurs s'entraident** : on peut noter Vigie (étoiles et mots à choisir), et la note est visible par tous. Quand Vigie repère une arnaque, « Prévenir les autres » signale le faux site ; dès deux personnes, les suivants voient « Déjà signalé 2 fois ». Première partie en ligne du projet : Cloudflare Pages Functions et base D1 dans l'Union européenne. Protections : pas de texte libre, vrais sites impossibles à signaler, un signalement par personne et par connexion, limite d'envois par jour, recherche par les 4 premiers caractères de l'empreinte du site, adresse IP jamais gardée. Testé en ligne depuis deux connexions, avec un site inventé.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
@@ -60,3 +61,7 @@ Interface V1.8 sur ordinateur :
 Lecture d'une capture d'écran, V2.7 (faux message) :
 
 ![Capture d'écran analysée](captures/capture-ecran.png)
+
+Signalements partagés, V2.8 (faux message) :
+
+![Déjà signalé 2 fois](captures/signalement.png)
