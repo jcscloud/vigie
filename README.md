@@ -28,7 +28,8 @@ flowchart LR
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
 4. **Duplicates**: finds exact copies of files and photos (SHA-256) and near-identical photos (perceptual hash), all on the phone. Deletion stays manual: iOS does not let web apps delete files.
 5. **Two-step security guide**: explains Google Authenticator to beginners, with steps for 8 common accounts and a reminder about backup codes.
-6. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
+6. **Scam checker**: paste a suspicious text, email or link and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device; it cannot guarantee that a message is safe.
+7. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
 
 ## What I did
 
@@ -79,7 +80,10 @@ flowchart LR
 3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
 4. **Doublons** : repère les copies exactes de fichiers et de photos (SHA-256) et les photos presque identiques (empreinte visuelle), le tout sur le téléphone. La suppression reste manuelle : iOS ne laisse pas une appli web supprimer des fichiers.
 5. **Double sécurité** : explique Google Authenticator aux débutants, avec les étapes pour 8 comptes courants et un rappel sur les codes de secours.
-6. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+6. **Arnaque ou pas ?** : on colle un SMS, un e-mail ou un lien suspect et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil ; elle ne peut pas garantir qu'un message est sûr.
+7. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+
+![Arnaque ou pas ?](captures/arnaque.png)
 
 ![Guide de la double sécurité](captures/double-securite.png)
 
