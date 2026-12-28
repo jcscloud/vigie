@@ -37,13 +37,13 @@ flowchart LR
 
 - **HTML, CSS, JavaScript**: no framework, no server, no account, no tracker.
 - **PWA**: installs on the home screen and opens offline.
-- **Cloudflare Pages** for hosting (in progress).
+- **Cloudflare Pages** for hosting: live.
 
 ## Limits and status
 
 - Vigie does not detect viruses and cannot read the whole phone: iOS forbids it.
 - A breach at a service does not prove that your account is affected.
-- Tested with simulated data; a real iPhone report is still to be tested.
+- Live breach and password lookups tested online; the iPhone scan was tested with simulated data, a real report is still to be tested.
 
 ## Author
 
@@ -88,13 +88,13 @@ flowchart LR
 
 - **HTML, CSS, JavaScript** : sans framework, sans serveur, sans compte, sans traceur.
 - **PWA** : s'installe sur l'écran d'accueil et s'ouvre hors ligne.
-- **Cloudflare Pages** pour l'hébergement (en cours).
+- **Cloudflare Pages** pour l'hébergement : en ligne.
 
 ## Limites et état du projet
 
 - Vigie ne détecte pas les virus et ne peut pas lire tout le téléphone : iOS l'interdit.
 - Une fuite chez un service ne prouve pas que ton compte est touché.
-- Testé avec des données simulées ; reste à tester avec un vrai rapport d'iPhone.
+- Recherche de fuites et de mots de passe testée en ligne ; scan iPhone testé avec des données simulées, reste à tester avec un vrai rapport.
 
 ## Auteur
 
