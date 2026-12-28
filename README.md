@@ -2,7 +2,7 @@
 
 **English** · [Français](#-version-française)
 
-A small robot for your phone that **flags data breaches** affecting the services you use, analyses the iPhone privacy report, and tells you what to do.
+A small security app for your phone that **flags data breaches** affecting the services you use, analyses the iPhone privacy report, and tells you what to do.
 The source code is private; this public repository presents **the project, why it exists and how it works**.
 
 ![Vigie dashboard, sample data](captures/tableau-de-bord.png)
@@ -23,7 +23,7 @@ flowchart LR
     D -- nothing known --> G[No known breach]
 ```
 
-1. **My services**: tick the services you use; the robot flags those hit by a recent breach, with the source.
+1. **My services**: tick the services you use; the app flags those hit by a recent breach, with the source.
 2. **iPhone scan**: reads the App Privacy Report exported by iOS (microphone, camera, location, tracking domains). The file is processed on the phone and never uploaded; the latest scan stays on the home screen and is compared with the previous one.
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
 4. **Duplicates**: finds exact copies of files and photos (SHA-256) and near-identical photos (perceptual hash), all on the phone. Deletion stays manual: iOS does not let web apps delete files.
@@ -54,7 +54,7 @@ flowchart LR
 
 ## 🇫🇷 Version française
 
-Un petit robot pour téléphone qui **signale les fuites de données** touchant les services que tu utilises, analyse le rapport de confidentialité de l'iPhone et t'explique quoi faire.
+Une petite appli de sécurité pour téléphone qui **signale les fuites de données** touchant les services que tu utilises, analyse le rapport de confidentialité de l'iPhone et t'explique quoi faire.
 Le code source reste privé ; ce dépôt public présente **le projet, pourquoi il existe et comment il marche**.
 
 ## Le problème
@@ -73,7 +73,7 @@ flowchart LR
     D -- rien de connu --> G[Aucune fuite connue]
 ```
 
-1. **Mes services** : on coche les services qu'on utilise ; le robot signale ceux touchés par une fuite récente, avec la source.
+1. **Mes services** : on coche les services qu'on utilise ; l'appli signale ceux touchés par une fuite récente, avec la source.
 2. **Scan iPhone** : lit le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage). Le fichier est traité sur le téléphone, jamais envoyé ; le dernier scan reste affiché sur l'accueil et il est comparé au précédent.
 3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
 4. **Doublons** : repère les copies exactes de fichiers et de photos (SHA-256) et les photos presque identiques (empreinte visuelle), le tout sur le téléphone. La suppression reste manuelle : iOS ne laisse pas une appli web supprimer des fichiers.

@@ -9,6 +9,7 @@
 - **V1.4** : nouvelle interface en tableau de bord sombre : chiffres clés, accès jour par jour, anneau par type de donnée, classement des applis et des pisteurs, jauge des réglages.
 - **V1.5** : analyse des doublons : copies exactes (SHA-256) et photos très proches (empreinte visuelle), comparées sur le téléphone.
 - **V1.6** : 119 fuites françaises de 2026, de janvier à décembre, avec recherche et tri par type de donnée ; fuites mondiales de 2026 ajoutées automatiquement ; deux gros boutons sur l'accueil.
+- **V1.7** : nouvelle identité bleue, icône cadenas de sécurité entouré de symboles (mail, banque, dossiers, Wi-Fi, alerte) à la place du robot jaune.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
@@ -29,3 +30,7 @@ Doublons V1.5 (images de test) :
 Fuites de 2026, V1.6 :
 
 ![Fuites 2026](captures/fuites-2026.png)
+
+Nouvelle icône V1.7 :
+
+<img src="captures/icone.png" width="180" alt="Icône de Vigie">
