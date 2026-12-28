@@ -56,7 +56,7 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 
 ## Author
 
-**jcs-cloud**. Data: [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Progress log: [JOURNAL.md](JOURNAL.md) (French).
+**jcs-cloud** · [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/). Data: [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Progress log: [JOURNAL.md](JOURNAL.md) (French).
 
 ---
 
@@ -118,4 +118,4 @@ Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois chos
 
 ## Auteur
 
-**jcs-cloud**. Données : [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Aide officielle : [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/), [17Cyber](https://17cyber.gouv.fr). Suivi : [JOURNAL.md](JOURNAL.md).
+**jcs-cloud** · [LinkedIn](https://www.linkedin.com/in/jeancharles-simeon-8a33361b2/). Données : [Have I Been Pwned](https://haveibeenpwned.com/) (CC BY 4.0). Aide officielle : [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr/), [17Cyber](https://17cyber.gouv.fr). Suivi : [JOURNAL.md](JOURNAL.md).
