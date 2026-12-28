@@ -37,6 +37,33 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 6. **Scam checker**: pick a screenshot (text is read on the phone with [Tesseract](https://github.com/naptha/tesseract.js), Apache 2.0) or paste a suspicious text, email or link, and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device; it cannot guarantee that a message is safe.
 7. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
 
+## What improved
+
+**From the first version to today.** Testing showed the app was too complicated, so the home screen went from a long page to two big buttons.
+
+<table>
+<tr><th>Before: V1.3</th><th>Now: V2.8</th></tr>
+<tr><td><img src="captures/accueil-scan.png" width="230" alt="Before: V1.3"></td><td><img src="captures/accueil.png" width="230" alt="Now: V2.8"></td></tr>
+</table>
+
+**A suspicious text? One screenshot is enough.** Vigie reads the text on the phone, explains the warning signs, and shows whether other people already reported the site.
+
+<table>
+<tr><th>1. The fake text message</th><th>2. The verdict</th></tr>
+<tr><td><img src="captures/1-faux-sms.png" width="230" alt="1. The fake text message"></td><td><img src="captures/2-verdict-signale.png" width="230" alt="2. The verdict"></td></tr>
+</table>
+
+**Public ratings.** Anyone can rate the app, without a name or an account.
+
+<table>
+<tr><th>Rate Vigie</th><th>Ratings visible to all</th></tr>
+<tr><td><img src="captures/3-noter.png" width="230" alt="Rate Vigie"></td><td><img src="captures/4-avis.png" width="230" alt="Ratings visible to all"></td></tr>
+</table>
+
+*Test data: the message, the reports and the ratings in these pictures are made up.*
+
+What real testing fixed: on a real iPhone in dark mode, blue links were not read, so a scam could have looked harmless. All links in that screenshot are now read.
+
 ## What I did
 
 - Came up with the idea and chose the features: breach alerts, phone analysis, installable app.
@@ -92,6 +119,35 @@ Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois chos
 5. **Double sécurité** : explique Google Authenticator aux débutants, avec les étapes pour 8 comptes courants et un rappel sur les codes de secours.
 6. **Arnaque ou pas ?** : on choisit une capture d'écran, ou on colle un SMS, un e-mail ou un lien suspect, et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil ; elle ne peut pas garantir qu'un message est sûr.
 7. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
+
+## Les améliorations en images
+
+**De la première version à aujourd'hui.** Les essais ont montré que l'appli était trop compliquée : l'accueil est passé d'une longue page à deux gros boutons.
+
+<table>
+<tr><th>Avant : V1.3</th><th>Maintenant : V2.8</th></tr>
+<tr><td><img src="captures/accueil-scan.png" width="230" alt="Avant : V1.3"></td><td><img src="captures/accueil.png" width="230" alt="Maintenant : V2.8"></td></tr>
+</table>
+
+**Un SMS louche ? Une capture d'écran suffit.** Vigie lit le texte sur le téléphone, explique les signes d'arnaque et dit si d'autres personnes ont déjà signalé le site.
+
+<table>
+<tr><th>1. Le faux SMS</th><th>2. Le verdict</th></tr>
+<tr><td><img src="captures/1-faux-sms.png" width="230" alt="1. Le faux SMS"></td><td><img src="captures/2-verdict-signale.png" width="230" alt="2. Le verdict"></td></tr>
+</table>
+
+**Des avis visibles par tous.** Chacun peut noter l'appli, sans nom ni compte.
+
+<table>
+<tr><th>Noter Vigie</th><th>Les avis, visibles par tous</th></tr>
+<tr><td><img src="captures/3-noter.png" width="230" alt="Noter Vigie"></td><td><img src="captures/4-avis.png" width="230" alt="Les avis, visibles par tous"></td></tr>
+</table>
+
+*Données de test : le message, les signalements et les avis de ces images sont inventés.*
+
+Ce qu'un vrai essai a permis de corriger : sur un iPhone en mode sombre, les liens bleus n'étaient pas lus, donc une arnaque aurait pu sembler normale. Tous les liens de cette capture sont maintenant lus.
+
+## Autres écrans
 
 ![Arnaque ou pas ?](captures/arnaque.png)
 
