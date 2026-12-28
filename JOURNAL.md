@@ -6,6 +6,8 @@
 - **V1.1** : scan du rapport de confidentialité iPhone, 5 réglages à vérifier.
 - **V1.2** : appli installable et menu en bas.
 - **V1.3** : le dernier scan iPhone reste enregistré sur le téléphone et s'affiche sur l'accueil, avec les nouveautés depuis le scan précédent.
+- **V1.4** : nouvelle interface en tableau de bord sombre : chiffres clés, accès jour par jour, anneau par type de donnée, classement des applis et des pisteurs, jauge des réglages.
+- **V1.5** : analyse des doublons : copies exactes (SHA-256) et photos très proches (empreinte visuelle), comparées sur le téléphone.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
@@ -14,3 +16,11 @@
 Accueil avec le dernier scan (données inventées) :
 
 ![Dernier scan sur l'accueil](captures/accueil-scan.png)
+
+Tableau de bord V1.4 (données inventées) :
+
+![Tableau de bord](captures/tableau-de-bord.png)
+
+Doublons V1.5 (images de test) :
+
+![Doublons](captures/doublons.png)
