@@ -5,6 +5,8 @@
 A small security app for your phone that **flags data breaches** affecting the services you use, analyses the iPhone privacy report, and tells you what to do.
 The source code is private; this public repository presents **the project, why it exists and how it works**.
 
+**[Open the app](https://vigie-robot.pages.dev/)** (in French, no account needed)
+
 ![Vigie home screen](captures/accueil.png)
 
 ## The problem
@@ -57,6 +59,8 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 ---
 
 ## 🇫🇷 Version française
+
+**[Ouvrir l'appli](https://vigie-robot.pages.dev/)** : gratuite, sans compte, à installer sur l'écran d'accueil.
 
 Une petite appli de sécurité pour téléphone qui **signale les fuites de données** touchant les services que tu utilises, analyse le rapport de confidentialité de l'iPhone et t'explique quoi faire.
 Le code source reste privé ; ce dépôt public présente **le projet, pourquoi il existe et comment il marche**.
