@@ -13,6 +13,7 @@
 - **V1.8** : interface refaite : état général, une recommandation à la fois, six tuiles illustrées et des écrans séparés, avec un menu latéral sur ordinateur.
 - **V1.9, audit** : 14 défauts reproduits puis corrigés. Stabilité : mémoire abîmée, comptage des accès de nuit, gros fichiers lus par blocs. Sécurité : pollution de prototype par un rapport piégé, réponses réseau contrôlées, délais maximum, mode hors ligne fiabilisé.
 - **V2.0, durcissement** : code séparé en trois fichiers, CSP stricte sans code en ligne, Trusted Types, affichage dans un autre site interdit, accès caméra, micro et position coupés. Attaques simulées : script injecté, HTML injecté, envoi vers un autre site et intégration en cadre, toutes bloquées.
+- **V2.1, double sécurité** : guide pour débuter avec Google Authenticator : à quoi ça sert, installation, étapes pour 8 comptes (Google, Instagram, TikTok, Snapchat, PayPal, Amazon, WhatsApp, banque), codes de secours et rappel de ne jamais donner un code. Le code affiché est un exemple tiré au hasard. Vigie n'enregistre que la liste des comptes cochés, sur l'appareil.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
@@ -41,3 +42,5 @@ Nouvelle icône V1.7 :
 Interface V1.8 sur ordinateur :
 
 ![Ordinateur](captures/ordinateur.png)
+
+![Double sécurité](captures/double-securite.png)
