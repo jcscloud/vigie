@@ -23,6 +23,8 @@ flowchart LR
     D -- nothing known --> G[No known breach]
 ```
 
+One **Scan** button runs every check in a row, then shows up to three things to do, one at a time. Behind it:
+
 1. **My services**: tick the services you use; the app flags those hit by a recent breach, with the source.
 2. **iPhone scan**: reads the App Privacy Report exported by iOS (microphone, camera, location, tracking domains). The file is processed on the phone and never uploaded; the latest scan stays on the home screen and is compared with the previous one.
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
@@ -74,6 +76,8 @@ flowchart LR
     E --> F[Gestes à faire]
     D -- rien de connu --> G[Aucune fuite connue]
 ```
+
+Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois choses à faire au maximum, une par une. Derrière ce bouton :
 
 1. **Mes services** : on coche les services qu'on utilise ; l'appli signale ceux touchés par une fuite récente, avec la source.
 2. **Scan iPhone** : lit le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage). Le fichier est traité sur le téléphone, jamais envoyé ; le dernier scan reste affiché sur l'accueil et il est comparé au précédent.

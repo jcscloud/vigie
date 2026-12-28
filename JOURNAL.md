@@ -15,6 +15,7 @@
 - **V2.0, durcissement** : code séparé en trois fichiers, CSP stricte sans code en ligne, Trusted Types, affichage dans un autre site interdit, accès caméra, micro et position coupés. Attaques simulées : script injecté, HTML injecté, envoi vers un autre site et intégration en cadre, toutes bloquées.
 - **V2.1, double sécurité** : guide pour débuter avec Google Authenticator : à quoi ça sert, installation, étapes pour 8 comptes (Google, Instagram, TikTok, Snapchat, PayPal, Amazon, WhatsApp, banque), codes de secours et rappel de ne jamais donner un code. Le code affiché est un exemple tiré au hasard. Vigie n'enregistre que la liste des comptes cochés, sur l'appareil.
 - **V2.2, arnaque ou pas ?** : on colle un SMS, un e-mail ou un lien suspect, Vigie montre les signes d'arnaque et quoi faire. Elle vérifie les fausses adresses, l'expéditeur, les liens cachés, les pièces jointes et les phrases pièges. Un e-mail complet peut être ouvert au format .eml. Tout se passe sur l'appareil, rien n'est enregistré. Test sur 20 messages inventés, jamais vus par le moteur : 7 arnaques repérées sur 10, aucune fausse alerte sur 10 messages normaux. Les 3 ratées ont ensuite été ajoutées aux règles.
+- **V2.3, un seul bouton** : l'accueil est réduit à un gros bouton « Scanner ». Vigie vérifie les services, le rapport iPhone, les réglages et la double sécurité à la suite, puis propose trois choses à faire au maximum, une par une. Les huit outils restent accessibles dans « Tous les outils ». Menu du téléphone réduit à trois boutons.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
@@ -47,3 +48,5 @@ Interface V1.8 sur ordinateur :
 ![Double sécurité](captures/double-securite.png)
 
 ![Arnaque ou pas ?](captures/arnaque.png)
+
+![Résultat du scan](captures/scan-en-un-bouton.png)
