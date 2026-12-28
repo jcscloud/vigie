@@ -66,6 +66,25 @@ On 28 December 2026 a tester received a real phishing email: a free "medical kit
 
 *The email shown is a reproduction without personal data. Doctolib has nothing to do with it: its name was misused.*
 
+### Then, seven real messages
+
+The same evening, the tester gave Vigie real messages found on the phone: five different scams and two ordinary emails (Instagram and Google).
+
+<table>
+<tr><th>Fake prize</th><th>Fake reward</th><th>Fake storage alert</th><th>Fake job 1</th><th>Fake job 2</th></tr>
+<tr><td><img src="captures/11-faux-lidl.png" width="180" alt="Fake prize"></td><td><img src="captures/13-faux-sephora.png" width="180" alt="Fake reward"></td><td><img src="captures/12-faux-cloud.png" width="180" alt="Fake storage alert"></td><td><img src="captures/14-faux-job.png" width="180" alt="Fake job 1"></td><td><img src="captures/15-faux-job-2.png" width="180" alt="Fake job 2"></td></tr>
+</table>
+
+| | Scams found | Normal emails wrongly accused |
+|---|---|---|
+| Rules, before this test | 3 out of 5 | 0 out of 2 |
+| **AI model** | **5 out of 5** | **0 out of 2** |
+| Rules, after adding the two missed tricks | 5 out of 5 | 0 out of 2 |
+
+The last line is expected, since the rules were corrected with these very messages. The AI had never seen them.
+
+*Names, email addresses, phone numbers and account names are hidden. The brands shown have nothing to do with these messages: their names were misused.*
+
 ## What improved
 
 **From the first version to today.** Testing showed the app was too complicated, so the home screen went from a long page to two big buttons.
@@ -177,6 +196,29 @@ Le 28 décembre 2026, un testeur a reçu un vrai mail d'arnaque : un « kit méd
 **Mesuré sur 24 messages inventés :** l'IA a repéré 12 arnaques sur 12 et accusé à tort 1 message normal sur 12. C'est un petit test, et elle peut encore se tromper.
 
 *Le mail montré est une reproduction sans donnée personnelle. Doctolib n'y est pour rien : son nom a été utilisé par des escrocs.*
+
+### Ensuite, sept vrais messages
+
+Le même soir, le testeur a donné à Vigie de vrais messages trouvés sur le téléphone : cinq arnaques différentes et deux mails ordinaires (Instagram et Google).
+
+<table>
+<tr><th>Faux gagnant</th><th>Fausse récompense</th><th>Fausse alerte</th><th>Faux job 1</th><th>Faux job 2</th></tr>
+<tr><td><img src="captures/11-faux-lidl.png" width="180" alt="Faux gagnant"></td><td><img src="captures/13-faux-sephora.png" width="180" alt="Fausse récompense"></td><td><img src="captures/12-faux-cloud.png" width="180" alt="Fausse alerte"></td><td><img src="captures/14-faux-job.png" width="180" alt="Faux job 1"></td><td><img src="captures/15-faux-job-2.png" width="180" alt="Faux job 2"></td></tr>
+</table>
+
+| | Arnaques repérées | Mails normaux accusés à tort |
+|---|---|---|
+| Règles, avant ce test | 3 sur 5 | 0 sur 2 |
+| **Robot IA** | **5 sur 5** | **0 sur 2** |
+| Règles, après l'ajout des deux pièges ratés | 5 sur 5 | 0 sur 2 |
+
+La dernière ligne est logique : les règles ont été corrigées avec ces messages. L'IA, elle, ne les avait jamais vus.
+
+<img src="captures/16-test-reel.png" width="230" alt="Vigie pendant le test sur un vrai iPhone">
+
+*Vigie pendant le test, sur l'iPhone du testeur.*
+
+*Les noms, adresses, numéros et comptes sont masqués. Les marques affichées n'y sont pour rien : des escrocs ont utilisé leur nom.*
 
 ## Les améliorations en images
 
