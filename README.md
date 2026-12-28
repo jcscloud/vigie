@@ -24,7 +24,7 @@ flowchart LR
 ```
 
 1. **My services**: tick the services you use; the robot flags those hit by a recent breach, with the source.
-2. **iPhone scan**: reads the App Privacy Report exported by iOS (microphone, camera, location, tracking domains). The file is processed on the phone and never uploaded.
+2. **iPhone scan**: reads the App Privacy Report exported by iOS (microphone, camera, location, tracking domains). The file is processed on the phone and never uploaded; the latest scan stays on the home screen and is compared with the previous one.
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
 4. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
 
@@ -73,7 +73,7 @@ flowchart LR
 ```
 
 1. **Mes services** : on coche les services qu'on utilise ; le robot signale ceux touchés par une fuite récente, avec la source.
-2. **Scan iPhone** : lit le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage). Le fichier est traité sur le téléphone, jamais envoyé.
+2. **Scan iPhone** : lit le Rapport de confidentialité des apps exporté par iOS (micro, caméra, position, domaines de pistage). Le fichier est traité sur le téléphone, jamais envoyé ; le dernier scan reste affiché sur l'accueil et il est comparé au précédent.
 3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
 4. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
 
