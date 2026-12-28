@@ -5,7 +5,7 @@
 A small security app for your phone that **flags data breaches** affecting the services you use, analyses the iPhone privacy report, and tells you what to do.
 The source code is private; this public repository presents **the project, why it exists and how it works**.
 
-![Vigie dashboard, sample data](captures/tableau-de-bord.png)
+![Vigie home screen](captures/accueil.png)
 
 ## The problem
 
