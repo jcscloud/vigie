@@ -1,4 +1,6 @@
-# vigie
+<p align="center"><img src="captures/icone-vigie.png" width="160" alt="Vigie, icône de l'application"></p>
+
+# Vigie
 
 **English** · [Français](#-version-française)
 
