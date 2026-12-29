@@ -29,6 +29,7 @@
 - **V3.1, sept vrais messages** : cinq arnaques et deux mails normaux trouvés sur le téléphone du testeur. Règles : 3 arnaques sur 5, aucune fausse alerte. Robot IA : 5 sur 5, aucune fausse alerte. Pièges ajoutés aux règles : faux recrutement par WhatsApp ou Telegram, fausses alertes de compte et faux gains en anglais. Captures publiées sans nom, adresse ni numéro.
 - **V3.2, les deux analyses en un seul bouton** : « Analyser » lance les règles, puis l'IA, et affiche un seul verdict, le plus prudent des deux. L'accord est demandé une seule fois, avant le premier envoi, et on peut arrêter ensuite.
 - **V3.3, les codes secrets mieux protégés** : un test avec un vrai SMS de banque a montré que les codes à 4 chiffres n'étaient pas masqués avant l'envoi à l'IA. Les codes et mots de passe écrits dans un message le sont maintenant. Vigie prévient aussi quand un message contient un code secret, et explique ce que fait le bouton « Vérifier avec l'IA ».
+- **V4.0, nouveau style** : plus de cadres, du texte et des lignes fines, dans l’esprit de webpulse3d.com. Un cadenas en 3D animé sur l’accueil, qui passe au rouge quand il y a une alerte, et un circuit animé en fond. Les textes et les fonctions n’ont pas changé.
 - **Présentation** : README en anglais et en français, code gardé en privé.
 - **Mise en ligne** : appli hébergée sur Cloudflare Pages. Testé en ligne : catalogue Have I Been Pwned (1 067 fuites), base Pwned Passwords, installation hors ligne.
 
