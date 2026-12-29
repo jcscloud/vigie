@@ -34,7 +34,7 @@ One **Scan** button runs every check in a row, then shows up to three things to 
 3. **Password check**: tells whether a password already appeared in a breach, without ever sending it (k-anonymity: only the first 5 characters of the SHA-1 hash are sent to Pwned Passwords).
 4. **Duplicates**: finds exact copies of files and photos (SHA-256) and near-identical photos (perceptual hash), all on the phone. Deletion stays manual: iOS does not let web apps delete files.
 5. **Two-step security guide**: explains Google Authenticator to beginners, with steps for 8 common accounts and a reminder about backup codes.
-6. **Scam checker**: pick a screenshot (text is read on the phone with [Tesseract](https://github.com/naptha/tesseract.js), Apache 2.0) or paste a suspicious text, email or link, and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device, except the optional AI opinion; it cannot guarantee that a message is safe.
+6. **Scam checker**: pick a screenshot (text is read on the phone with [Tesseract](https://github.com/naptha/tesseract.js), Apache 2.0) or paste a suspicious text, email or link, and see the warning signs (lookalike domains, sender mismatch, hidden links, risky attachments, pressure tactics). Runs on the device, except the AI check, if the person agrees; it cannot guarantee that a message is safe.
 7. **Emergency**: what to do depending on what leaked (password, bank, contact details, identity).
 
 ## A real test: the scam Vigie missed
@@ -55,7 +55,7 @@ On 28 December 2026 a tester received a real phishing email: a free "medical kit
 
 1. Each screenshot is now read twice, once by comparing every pixel with the background around it.
 2. New rules: fake prize, free kit, fake survey, reward to claim.
-3. A list will always be one step behind, so I added an **AI model** (Gemma, on Cloudflare Workers AI) for scams nobody has listed yet. It is only used if the person asks: phone numbers and email addresses are removed first, and Vigie does not store the message.
+3. A list will always be one step behind, so I added an **AI model** (Gemma, on Cloudflare Workers AI) for scams nobody has listed yet. One button runs the rules, then the AI, and shows the more cautious of the two verdicts. The person is asked once before anything is sent: phone numbers and email addresses are removed first, and Vigie does not store the message.
 
 <table>
 <tr><th>Ask the AI</th><th>Its answer</th><th>Scam of the moment</th></tr>
@@ -165,7 +165,7 @@ Un seul bouton **Scanner** enchaîne les vérifications, puis propose trois chos
 3. **Mot de passe** : dit s'il est déjà apparu dans une fuite, sans jamais l'envoyer (k-anonymat : seuls les 5 premiers caractères de l'empreinte SHA-1 partent vers Pwned Passwords).
 4. **Doublons** : repère les copies exactes de fichiers et de photos (SHA-256) et les photos presque identiques (empreinte visuelle), le tout sur le téléphone. La suppression reste manuelle : iOS ne laisse pas une appli web supprimer des fichiers.
 5. **Double sécurité** : explique Google Authenticator aux débutants, avec les étapes pour 8 comptes courants et un rappel sur les codes de secours.
-6. **Arnaque ou pas ?** : on choisit une capture d'écran, ou on colle un SMS, un e-mail ou un lien suspect, et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil, sauf l'avis de l'IA si on le demande ; elle ne peut pas garantir qu'un message est sûr.
+6. **Arnaque ou pas ?** : on choisit une capture d'écran, ou on colle un SMS, un e-mail ou un lien suspect, et l'appli montre les signes d'arnaque (fausses adresses, expéditeur incohérent, liens cachés, pièces jointes à risque, pression). Tout se passe sur l'appareil, sauf la vérification par l'IA si on l'accepte ; elle ne peut pas garantir qu'un message est sûr.
 7. **Urgence** : quoi faire selon ce qui a fuité (mot de passe, banque, contact, identité).
 
 ## Un vrai test : l'arnaque que Vigie a ratée
@@ -186,7 +186,7 @@ Le 28 décembre 2026, un testeur a reçu un vrai mail d'arnaque : un « kit méd
 
 1. Chaque capture est lue deux fois, dont une en comparant chaque point au fond qui l'entoure.
 2. Nouvelles règles : faux gagnant, kit gratuit, fausse enquête, récompense à réclamer.
-3. Une liste aura toujours un train de retard. J'ai donc ajouté une **IA** (Gemma, sur Cloudflare Workers AI) pour les arnaques que personne n'a encore listées. Elle sert seulement si la personne le demande : les numéros et les adresses e-mail sont retirés avant l'envoi, et Vigie ne garde pas le message.
+3. Une liste aura toujours un train de retard. J'ai donc ajouté une **IA** (Gemma, sur Cloudflare Workers AI) pour les arnaques que personne n'a encore listées. Un seul bouton lance les règles, puis l'IA, et affiche le plus prudent des deux verdicts. L'accord est demandé une fois avant tout envoi : les numéros et les adresses e-mail sont retirés avant l'envoi, et Vigie ne garde pas le message.
 
 <table>
 <tr><th>Demander à l’IA</th><th>Sa réponse</th><th>L’arnaque du moment</th></tr>
